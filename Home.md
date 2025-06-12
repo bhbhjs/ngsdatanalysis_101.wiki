@@ -54,4 +54,12 @@ mamba activate tb-profiler
 mamba install tb-profiler
 ```
 
+```bash
+mamba create -n mtbtyper
+```
+
+```bash pip install numpy, pandas and scikit-allel ```
+
+
+
 
