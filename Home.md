@@ -59,7 +59,7 @@ mamba create -n mtbtyper
 ```
 
 ```bash
-pip install numpy, pandas and scikit-allel
+pip install numpy pandas scikit-allel
 ```
 
 
