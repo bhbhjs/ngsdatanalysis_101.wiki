@@ -37,6 +37,18 @@ biodonda::ivar
 ```
 
 ```bash
+mamba create -n seq_analysis \
+bioconda::nanoplot \
+bioconda::nanocomp \
+bioconda::fastqc \
+bioconda::filtlong \
+bioconda::minimap2 \
+bioconda::samtools \
+biodonda::ivar \
+-y
+```
+
+```bash
 mamba create –n tb-profiler
 mamba activate tb-profiler
 mamba install tb-profiler
