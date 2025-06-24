@@ -22,46 +22,27 @@ cd
 mkdir scripts data results
 ```
 
-```bash
-mamba create –n snpplet
-```
 
 ```bash
-mamba activate snpplet
-```
-
-```bash
+mamba create -n seq_analysis
+mamba activate seq_analysis
 mamba install \
+bioconda::nanoplot \
+bioconda::nanocomp \
 bioconda::fastqc \
-bioconda::multiqc \
-bioconda::trimmomatic \
-bioconda::gatk4 \
+bioconda::filtlong \
+bioconda::minimap2 \
 bioconda::samtools \
-bioconda::vcftools \
-bioconda::datamash=1.9 \
-bioconda::snp-dists 
+biodonda::ivar
 ```
 
 ```bash
 mamba create –n tb-profiler
-```
-
-```bash
 mamba activate tb-profiler
-```
-
-```bash
 mamba install tb-profiler
 ```
 
 ```bash
 mamba create -n mtbtyper
-```
-
-```bash
 pip install numpy pandas scikit-allel
 ```
-
-
-
-
