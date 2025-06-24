@@ -54,6 +54,14 @@ mamba activate tb-profiler
 mamba install tb-profiler
 ```
 
+Delete bcftools that came with tb-profiler installation, re-install bcftools version 1.22
+```bash
+mamba install bioconda::bcftools=1.22
+```
+If it does not work, cry, and try again with another method; install from source
+
+
+
 ```bash
 mamba create -n mtbtyper
 pip install numpy pandas scikit-allel
