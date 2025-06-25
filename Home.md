@@ -1,27 +1,3 @@
-Welcome to the ngsdatanalysis_101 wiki!
-
-
-```bash
-pwd
-```
-
-```bash
-ls
-```
-
-```bash
-ll
-```
-
-```bash
-cd
-```
-
-
-```bash
-mkdir scripts data results
-```
-
 ```bash
 mamba create -n seq_analysis \
 bioconda::nanoplot \
@@ -43,10 +19,3 @@ Delete bcftools that came with tb-profiler installation, re-install bcftools ver
 mamba install bioconda::bcftools=1.22
 ```
 If it does not work, cry, and try again with another method; install from source
-
-
-
-```bash
-mamba create -n mtbtyper
-pip install numpy pandas scikit-allel
-```
