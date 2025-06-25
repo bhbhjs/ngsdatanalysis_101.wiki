@@ -1,5 +1,5 @@
 ```bash
-mamba create -n seq_analysis \
+conda create -n seq_analysis \
 bioconda::nanoplot \
 bioconda::nanocomp \
 bioconda::minimap2 \
@@ -9,9 +9,9 @@ biodonda::ivar \
 ```
 
 ```bash
-mamba create –n tb-profiler
-mamba activate tb-profiler
-mamba install tb-profiler
+conda create –n tb-profiler
+conda activate tb-profiler
+conda install tb-profiler
 ```
 
 Delete bcftools that came with tb-profiler installation, re-install bcftools version 1.22
