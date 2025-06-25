@@ -22,26 +22,10 @@ cd
 mkdir scripts data results
 ```
 
-
-```bash
-mamba create -n seq_analysis
-mamba activate seq_analysis
-mamba install \
-bioconda::nanoplot \
-bioconda::nanocomp \
-bioconda::fastqc \
-bioconda::filtlong \
-bioconda::minimap2 \
-bioconda::samtools \
-biodonda::ivar
-```
-
 ```bash
 mamba create -n seq_analysis \
 bioconda::nanoplot \
 bioconda::nanocomp \
-bioconda::fastqc \
-bioconda::filtlong \
 bioconda::minimap2 \
 bioconda::samtools \
 biodonda::ivar \
