@@ -3,8 +3,7 @@ conda create -n seq_analysis \
 bioconda::nanoplot \
 bioconda::nanocomp \
 bioconda::minimap2 \
-bioconda::samtools \
-biodonda::ivar
+bioconda::samtools
 ```
 
 ```bash
