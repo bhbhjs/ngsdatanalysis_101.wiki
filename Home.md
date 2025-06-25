@@ -9,9 +9,7 @@ biodonda::ivar \
 ```
 
 ```bash
-conda create –n tb-profiler
-conda activate tb-profiler
-conda install tb-profiler
+conda create –n tb-profiler bioconda::tb-profiler -y
 ```
 
 Delete bcftools that came with tb-profiler installation, re-install bcftools version 1.22
