@@ -53,7 +53,7 @@ done
 ```bash
 ls * > 1
 sed 's/.fastq.gz//g' 1 > 2
-for i in $(seq 1 25); do echo "/home/bb/test/"; done > 3
-paste -d "" 3 2 > 4
+for i in $(seq 1 25); do echo "/PWD/"; done > 3
+paste -d "" 3 1 > 4
 paste -d , 2 4 > 5
 ```
