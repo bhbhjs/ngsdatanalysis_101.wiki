@@ -1,3 +1,11 @@
+
+https://1drv.ms/f/c/6700a70ccc5f35aa/Et5QqqSKg_hIokJAEW8uVcABtjVgzBLQzfTKqngIX11DKQ?e=MUDGb3
+
+
+
+
+
+
 ```bash
 conda create -n seq_analysis \
 bioconda::nanoplot \
